@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.18
+
+- Bump dependency (Dependabot)
+
 ## 0.3.17
 
 - Bump dependency (Dependabot)
